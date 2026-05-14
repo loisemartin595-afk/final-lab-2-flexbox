@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;   /* Aligns items horizontally */
+  align-items: center;       /* Aligns items vertically */
+  height: 300px;
+  border: 2px solid #333;
+  background-color: #f9f9f9;
+}
+
+.box {
+  width: 60px;
+  height: 60px;
+  margin: 10px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
